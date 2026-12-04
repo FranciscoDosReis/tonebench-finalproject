@@ -13,3 +13,8 @@ dependencies = [
     "pyloudnorm>=0.2.0",
     "soundfile>=0.14.0",
 ]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
